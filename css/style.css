@@ -1,0 +1,148 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap");
+
+:root {
+  --primary-blue-500: hsl(215, 51%, 70%);
+  --primary-cyan-400: hsl(178, 100%, 50%);
+  --neutral-blue-950-main-bg: hsl(217, 54%, 11%);
+  --neutral-blue-900-card-bg: hsl(216, 50%, 16%);
+  --neutral-blue-800-line: hsl(215, 32%, 27%);
+  --neutral-White: hsl(0, 0%, 100%);
+
+  --font-size-p: 1.1rem;
+  --font-family: "Outfit";
+  --fw-300: 300;
+  --fw-400: 400;
+  --fw-600: 600;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.card-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--neutral-blue-950-main-bg);
+  padding: 3rem 1rem;
+  min-height: 87.5vh;
+}
+.card-content {
+  background-color: var(--neutral-blue-900-card-bg);
+  border-radius: 1rem;
+  border: none;
+  padding: 1.5rem;
+}
+.card-image {
+  position: relative;
+  overflow: hidden;
+}
+
+.card-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 1rem;
+  display: block;
+  width: 100%;
+  transition: filter 0.3s;
+}
+
+.img-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 255, 247, 0.6); /* bg bleu semi-transparent */
+  opacity: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: opacity 0.3s;
+}
+
+.icon-eye {
+  color: #fff;
+  font-size: 3rem;
+}
+
+.card-image:hover .img-overlay {
+  opacity: 1;
+  border-radius: 1rem;
+}
+.card-text {
+  font-family: var(--font-family);
+}
+.card-text h1 {
+  color: var(--neutral-White);
+  font-weight: var(--fw-600);
+}
+.card-text h1:hover {
+  color: var(--primary-cyan-400);
+  font-weight: var(--fw-600);
+}
+.card-text p {
+  color: var(--primary-blue-500);
+  font-weight: var(--fw-300);
+  font-size: var(--font-size-p);
+}
+.card-details {
+  display: flex;
+  justify-content: space-between;
+}
+.ethereum,
+.clock {
+  display: flex;
+  align-items: center;
+}
+.ethereum span,
+.clock span {
+  margin-inline-start: 0.3rem;
+}
+.ethereum span {
+  color: var(--primary-cyan-400);
+  font-weight: var(--fw-600);
+}
+.clock span {
+  color: var(--primary-blue-500);
+  font-weight: var(--fw-400);
+}
+hr {
+  border: none;
+  border-top: 0.1rem solid var(--neutral-blue-800-line);
+  margin: 24px auto;
+  opacity: 0.5;
+}
+.card-user {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.card-user img {
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 0.1rem solid var(--neutral-White);
+  border-radius: 3rem;
+}
+.card-user p {
+  margin-inline-start: 1rem;
+  color: var(--primary-blue-500);
+  font-weight: var(--fw-400);
+}
+.card-user span {
+  color: var(--neutral-White);
+}
+.card-user span:hover {
+  color: var(--primary-cyan-400);
+}
+
+@media (min-width:90rem) {
+    .card-section{
+        min-height: 100vh;
+        padding: 0;
+    }
+    .card-content{
+        width: 20%;
+    }
+}
